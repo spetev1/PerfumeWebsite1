@@ -1,0 +1,288 @@
+[
+  
+  {
+    "name": { "en": "Jean Paul Gaultier Le Male", "bg": "Jean Paul Gaultier Le Male" },
+    "description": { "en": "Iconic aromatic fougère with mint, lavender, and vanilla.", "bg": "Иконичен ароматен фужер с мента, лавандула и ванилия." },
+    "brand": "Jean Paul Gaultier",
+    "category": "men",
+    "notes": ["Lavender","Mint","Bergamot","Cardamom","Artemisia","Cinnamon","Orange Blossom","Caraway","Vanilla","Tonka Bean","Sandalwood","Cedar","Amber"],
+    "price": 69.00,
+    "promo": false,
+    "imageUrl": "/images/jpg-le-male.png"
+  },
+  {
+    "name": { "en": "Jean Paul Gaultier Le Male Le Parfum", "bg": "Jean Paul Gaultier Le Male Le Parfum" },
+    "description": { "en": "Warmer, spicier interpretation with cardamom, iris, and vanilla.", "bg": "По-топла, по-пикантна интерпретация с кардамон, ирис и ванилия." },
+    "brand": "Jean Paul Gaultier",
+    "category": "men",
+    "notes": ["Cardamom","Lavender","Iris","Vanilla","Woody Notes","Oriental Notes"],
+    "price": 89.00,
+    "oldPrice": 99.00,
+    "promo": true,
+    "imageUrl": "/images/jpg-le-male-le-parfum.png"
+  },
+  {
+    "name": { "en": "Jean Paul Gaultier Ultra Male", "bg": "Jean Paul Gaultier Ultra Male" },
+    "description": { "en": "Sweet, spicy power with pear, cinnamon, and vanilla over amber woods.", "bg": "Сладък, пикантен характер с круша, канела и ванилия върху амброви дървесни нотки." },
+    "brand": "Jean Paul Gaultier",
+    "category": "men",
+    "notes": ["Pear","Lavender","Mint","Bergamot","Lemon","Cinnamon","Clary Sage","Caraway","Vanilla","Amber","Patchouli","Cedar"],
+    "price": 85.00,
+    "promo": false,
+    "imageUrl": "/images/jpg-ultra-male.png"
+  },
+
+  {
+    "name": { "en": "Giorgio Armani Code", "bg": "Giorgio Armani Code" },
+    "description": { "en": "Warm spicy and woody with tonka bean and amber.", "bg": "Топъл пикантен и дървесен аромат с тонка и амбра." },
+    "brand": "Giorgio Armani",
+    "category": "men",
+    "notes": ["Lemon","Bergamot","Star Anise","Olive Blossom","Guaiac Wood","Leather","Tonka Bean","Tobacco"],
+    "price": 78.00,
+    "promo": false,
+    "imageUrl": "/images/armani-code.png"
+  },
+  {
+    "name": { "en": "Giorgio Armani Acqua di Giò", "bg": "Giorgio Armani Acqua di Giò" },
+    "description": { "en": "Fresh citrus aquatic with marine notes and aromatic herbs.", "bg": "Свеж цитрусов акватичен аромат с морски нотки и ароматни билки." },
+    "brand": "Giorgio Armani",
+    "category": "men",
+    "notes": ["Lime","Lemon","Bergamot","Jasmine","Orange","Mandarin Orange","Neroli","Sea Notes","Calone","Rosemary","Patchouli","White Musk","Cedar","Oakmoss","Amber"],
+    "price": 72.00,
+    "oldPrice": 82.00,
+    "promo": true,
+    "imageUrl": "/images/armani-acqua-di-gio.png"
+  },
+  {
+    "name": { "en": "Emporio Armani Stronger With You", "bg": "Emporio Armani Stronger With You" },
+    "description": { "en": "Sweet gourmand with vanilla, chestnut and spices over amber woods.", "bg": "Сладък гурме аромат с ванилия, кестен и подправки върху амброви дървесни нотки." },
+    "brand": "Giorgio Armani",
+    "category": "men",
+    "notes": ["Cardamom","Pink Pepper","Violet Leaf","Sage","Lavender","Vanilla","Chestnut","Smoke"],
+    "price": 79.00,
+    "promo": false,
+    "imageUrl": "/images/armani-stronger-with-you.png"
+  },
+
+  {
+    "name": { "en": "Yves Saint Laurent La Nuit de L'Homme", "bg": "Yves Saint Laurent La Nuit de L'Homme" },
+    "description": { "en": "Seductive spicy cardamom over warm woods and aromatic notes.", "bg": "Съблазнителен пикантен кардамон върху топли дървесни и ароматни нотки." },
+    "brand": "Yves Saint Laurent",
+    "category": "men",
+    "notes": ["Cardamom","Lavender","Cedar","Bergamot","Vetiver","Caraway"],
+    "price": 82.00,
+    "promo": false,
+    "imageUrl": "/images/ysl-la-nuit.png"
+  },
+  {
+  "name": { "en": "Yves Saint Laurent L'Homme", "bg": "Yves Saint Laurent L'Homme" },
+  "description": { "en": "Fresh citrus and ginger with a clean woody base.", "bg": "Свеж цитрус и джинджифил с чиста дървесна база." },
+  "brand": "Yves Saint Laurent",
+  "category": "men",
+  "notesTop": ["Ginger", "Bergamot", "Lemon"],
+  "notesMid": ["White Pepper", "Basil", "Violet Leaf"],
+  "notesBase": ["Tonka Bean", "Cedar", "Vetiver"],
+  "notes": ["Ginger","Bergamot","Lemon","White Pepper","Basil","Violet Leaf","Tonka Bean","Cedar","Vetiver"],
+  "price": 74.00,
+  "oldPrice": 84.00,
+  "promo": true,
+  "imageUrl": "/images/ysl-lhomme.png"
+}
+,
+  {
+    "name": { "en": "Yves Saint Laurent Y Eau de Parfum", "bg": "Yves Saint Laurent Y Eau de Parfum" },
+    "description": { "en": "Modern aromatic fougère with apple, sage and woods.", "bg": "Съвременен ароматен фужер с ябълка, салвия и дървесни нотки." },
+    "brand": "Yves Saint Laurent",
+    "category": "men",
+    "notes": ["Apple","Bergamot","Ginger","Sage","Juniper Berries","Geranium","Amberwood","Tonka Bean","Cedar","Vetiver","Olibanum"],
+    "price": 88.00,
+    "promo": false,
+    "imageUrl": "/images/ysl-y-edp.png"
+  },
+
+  {
+    "name": { "en": "Chanel Coco Mademoiselle", "bg": "Chanel Coco Mademoiselle" },
+    "description": { "en": "Modern chypre with bright citrus, rose and patchouli.", "bg": "Модерен шипров аромат с ярки цитруси, роза и пачули." },
+    "brand": "Chanel",
+    "category": "women",
+    "notes": ["Orange","Mandarin Orange","Bergamot","Orange Blossom","Turkish Rose","Jasmine","Mimosa","Ylang-Ylang","Patchouli","White Musk","Vanilla","Vetiver","Tonka Bean","Opoponax"],
+    "price": 98.00,
+    "promo": false,
+    "imageUrl": "/images/coco-mademoiselle.png"
+  },
+  {
+    "name": { "en": "Dior J'adore", "bg": "Dior J'adore" },
+    "description": { "en": "Radiant white-floral bouquet with jasmine and ylang-ylang.", "bg": "Сияен бял флорален букет с жасмин и иланг-иланг." },
+    "brand": "Dior",
+    "category": "women",
+    "notes": ["Pear","Melon","Magnolia","Peach","Mandarin Orange","Bergamot","Jasmine","Lily-of-the-Valley","Tuberose","Freesia","Rose","Orchid","Violet","Plum","Musk","Vanilla","Cedar","Blackberry"],
+    "price": 105.00,
+    "promo": false,
+    "imageUrl": "/images/dior-jadore.png"
+  },
+  {
+    "name": { "en": "Lancome La Vie Est Belle", "bg": "Lancome La Vie Est Belle" },
+    "description": { "en": "Sweet gourmand signature with vanilla and praline.", "bg": "Сладък гурме аромат с ванилия и пралина." },
+    "brand": "Lancome",
+    "category": "women",
+    "notes": ["Black Currant","Pear","Iris","Jasmine","Orange Blossom","Praline","Vanilla","Patchouli","Tonka Bean"],
+    "price": 95.00,
+    "oldPrice": 109.00,
+    "promo": true,
+    "imageUrl": "/images/la-vie-est-belle.png"
+  },
+  {
+    "name": { "en": "Yves Saint Laurent Black Opium", "bg": "Yves Saint Laurent Black Opium" },
+    "description": { "en": "Addictive coffee, vanilla and white florals.", "bg": "Пристрастяващ кафе аромат с ванилия и бели цветя." },
+    "brand": "Yves Saint Laurent",
+    "category": "women",
+    "notes": ["Pear","Pink Pepper","Orange Blossom","Coffee","Jasmine","Bitter Almond","Licorice","Vanilla","Patchouli","Cashmere Wood","Cedar"],
+    "price": 99.00,
+    "promo": false,
+    "imageUrl": "/images/ysl-black-opium.png"
+  },
+  {
+    "name": { "en": "Chanel Chance Eau Tendre", "bg": "Chanel Chance Eau Tendre" },
+    "description": { "en": "Fresh fruity-floral with grapefruit and jasmine.", "bg": "Свеж плодов-флорален аромат с грейпфрут и жасмин." },
+    "brand": "Chanel",
+    "category": "women",
+    "notes": ["Quince","Grapefruit","Hyacinth","Jasmine","Musk","Iris","Cedar","Amber"],
+    "price": 88.00,
+    "promo": false,
+    "imageUrl": "/images/chance-eau-tendre.png"
+  },
+  {
+    "name": { "en": "Carolina Herrera Good Girl", "bg": "Carolina Herrera Good Girl" },
+    "description": { "en": "Bold oriental with almond, tuberose and cocoa.", "bg": "Дръзък ориентален аромат с бадем, тубероза и какао." },
+    "brand": "Carolina Herrera",
+    "category": "women",
+    "notes": ["Almond","Coffee","Bergamot","Lemon","Jasmine Sambac","Tuberose","Orris","Tonka Bean","Cacao","Vanilla","Praline","Sandalwood","Amber","Musk","Cinnamon","Cashmere Wood","Patchouli","Cedar"],
+    "price": 96.00,
+    "oldPrice": 109.00,
+    "promo": true,
+    "imageUrl": "/images/good-girl.png"
+  },
+  {
+    "name": { "en": "Viktor&Rolf Flowerbomb", "bg": "Viktor&Rolf Flowerbomb" },
+    "description": { "en": "Intense floral bouquet with sweet amber warmth.", "bg": "Интензивен флорален букет със сладка амбра." },
+    "brand": "Viktor&Rolf",
+    "category": "women",
+    "notes": ["Tea","Bergamot","Osmanthus","Orchid","Jasmine","Rose","Freesia","African Orange Flower","Patchouli","Musk","Vanilla"],
+    "price": 102.00,
+    "promo": false,
+    "imageUrl": "/images/flowerbomb.png"
+  },
+  {
+    "name": { "en": "Marc Jacobs Daisy", "bg": "Marc Jacobs Daisy" },
+    "description": { "en": "Light fruity-floral with berries and violet.", "bg": "Лек плодов-флорален аромат с горски плодове и теменужка." },
+    "brand": "Marc Jacobs",
+    "category": "women",
+    "notes": ["Violet Leaf","Blood Grapefruit","Strawberry","Violet","Gardenia","Jasmine","Musk","White Woods","Vanilla"],
+    "price": 84.00,
+    "promo": false,
+    "imageUrl": "/images/marc-jacobs-daisy.png"
+  },
+  {
+    "name": { "en": "Giorgio Armani Si Eau de Parfum", "bg": "Giorgio Armani Si Eau de Parfum" },
+    "description": { "en": "Elegant fruity chypre with blackcurrant, rose and vanilla.", "bg": "Елегантен плодов шипър с касис, роза и ванилия." },
+    "brand": "Giorgio Armani",
+    "category": "women",
+    "notes": ["Blackcurrant (Cassis)","Bergamot","Mandarin","Rose de Mai","Freesia","Patchouli","Vanilla","Ambroxan","Woody Notes"],
+    "price": 97.00,
+    "promo": false,
+    "imageUrl": "/images/armani-si-edp.png"
+  },
+
+  {
+    "name": { "en": "Louis Vuitton Sun Song", "bg": "Louis Vuitton Sun Song" },
+    "description": { "en": "Radiant citrus cologne with orange blossom and musks.", "bg": "Сияен цитрусов аромат с портокалов цвят и мускуси." },
+    "brand": "Louis Vuitton",
+    "category": "unisex",
+    "notes": ["Citron","Orange Blossom","Musk"],
+    "price": 230.00,
+    "promo": false,
+    "imageUrl": "/images/lv-sun-song.png"
+  },
+  {
+    "name": { "en": "Louis Vuitton Cactus Garden", "bg": "Louis Vuitton Cactus Garden" },
+    "description": { "en": "Sparkling green tea with citrus and fresh herbs.", "bg": "Искрящ зелен чай с цитрус и свежи билки." },
+    "brand": "Louis Vuitton",
+    "category": "unisex",
+    "notes": ["Maté","Calabrian Bergamot","Lemongrass"],
+    "price": 230.00,
+    "promo": false,
+    "imageUrl": "/images/lv-cactus-garden.png"
+  },
+  {
+    "name": { "en": "Louis Vuitton Afternoon Swim", "bg": "Louis Vuitton Afternoon Swim" },
+    "description": { "en": "Vibrant citrus burst of orange, bergamot and mandarin.", "bg": "Жизнена цитрусова експлозия от портокал, бергамот и мандарина." },
+    "brand": "Louis Vuitton",
+    "category": "unisex",
+    "notes": ["Orange","Bergamot","Mandarin"],
+    "price": 230.00,
+    "oldPrice": 245.00,
+    "promo": true,
+    "imageUrl": "/images/lv-afternoon-swim.png"
+  },
+  {
+    "name": { "en": "Louis Vuitton On The Beach", "bg": "Louis Vuitton On The Beach" },
+    "description": { "en": "Salty citrus with aromatic herbs and a sunny vibe.", "bg": "Солен цитрус с ароматни билки и слънчево настроение." },
+    "brand": "Louis Vuitton",
+    "category": "unisex",
+    "notes": ["Yuzu","Neroli","Cypress","Rosemary","Thyme","Pink Pepper","Sea Notes","Sand"],
+    "price": 235.00,
+    "promo": false,
+    "imageUrl": "/images/lv-on-the-beach.png"
+  },
+  {
+    "name": { "en": "Louis Vuitton California Dream", "bg": "Louis Vuitton California Dream" },
+    "description": { "en": "Soft musky citrus with ambrette and a warm sunset feel.", "bg": "Мек мускусов цитрус с амбрета и усещане за топъл залез." },
+    "brand": "Louis Vuitton",
+    "category": "unisex",
+    "notes": ["Mandarin","Ambrette","Benzoin"],
+    "price": 240.00,
+    "oldPrice": 255.00,
+    "promo": true,
+    "imageUrl": "/images/lv-california-dream.png"
+  },
+  {
+    "name": { "en": "Louis Vuitton Pacific Chill", "bg": "Louis Vuitton Pacific Chill" },
+    "description": { "en": "Zesty citrus and blackcurrant leaf for cooling freshness.", "bg": "Сочен цитрус и листа от касис за охлаждаща свежест." },
+    "brand": "Louis Vuitton",
+    "category": "unisex",
+    "notes": ["Blackcurrant","Coriander Seed","Lemon","Orange","Basil"],
+    "price": 250.00,
+    "promo": false,
+    "imageUrl": "/images/lv-pacific-chill.png"
+  },
+  {
+    "name": { "en": "Louis Vuitton Ombre Nomade", "bg": "Louis Vuitton Ombre Nomade" },
+    "description": { "en": "Deep smoky oud with rose and amber.", "bg": "Дълбок димен уд с роза и амбра." },
+    "brand": "Louis Vuitton",
+    "category": "unisex",
+    "notes": ["Agarwood (Oud)","Benzoin","Raspberry","Rose","Incense"],
+    "price": 340.00,
+    "promo": false,
+    "imageUrl": "/images/lv-ombre-nomade.png"
+  },
+  {
+    "name": { "en": "Louis Vuitton Sables Roses", "bg": "Louis Vuitton Sables Roses" },
+    "description": { "en": "Opulent rose and oud wrapped in amber.", "bg": "Богата роза и уд, обвити в амбра." },
+    "brand": "Louis Vuitton",
+    "category": "unisex",
+    "notes": ["Rose","Oud","Amber"],
+    "price": 330.00,
+    "promo": false,
+    "imageUrl": "/images/lv-sables-roses.png"
+  },
+  {
+    "name": { "en": "Louis Vuitton Nuit de Feu", "bg": "Louis Vuitton Nuit de Feu" },
+    "description": { "en": "Intense incense, leather and oud in a dark aura.", "bg": "Интензивен тамян, кожа и уд в тъмна аура." },
+    "brand": "Louis Vuitton",
+    "category": "unisex",
+    "notes": ["Incense","Leather","Oud"],
+    "price": 350.00,
+    "promo": false,
+    "imageUrl": "/images/lv-nuit-de-feu.png"
+  }
+]
